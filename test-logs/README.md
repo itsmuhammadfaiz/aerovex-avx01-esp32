@@ -1,16 +1,19 @@
 # Log Pengujian
 
-Folder ini berisi log Serial Monitor **asli** dari pengujian alat fisik. Jangan menyunting isi log.
+- [`RESULTS.md`](RESULTS.md): ringkasan hasil pengujian T01–T13 alat fisik.
+- Log Serial Monitor asli, foto, dan video tiap pengujian disimpan di [Google Drive 01_Pengujian](https://drive.google.com/drive/folders/1RO0Ob-CyLd08psrM1e7A-BSPV8_T5c0H) (satu subfolder per kode uji).
+
+Jika log mentah disalin ke folder ini, jangan menyunting isinya.
 
 ## Cara merekam
 
-1. Buka Serial Monitor (115200 baud, line ending Newline), lalu ketik `CSV` agar keluaran berupa data CSV tiap sampel.
-2. Jalankan skenario uji sesuai Tabel 5.1 laporan.
+1. Buka Serial Monitor (115200 baud, line ending Newline), aktifkan *Show timestamp*, lalu ketik `CSV` agar keluaran berupa data CSV tiap sampel.
+2. Jalankan skenario uji sesuai tabel di `RESULTS.md`.
 3. Salin seluruh output (termasuk baris `#` dan header CSV) ke file teks.
 
 ## Penamaan file
 
-`Txx_<deskripsi>_<YYYYMMDD>.csv`, contoh `T03_hysteresis_suhu_20261218.csv`.
+`Txx_LOG_<keterangan>.txt`, contoh `T03_LOG_hysteresis-suhu.txt`.
 
 ## Format CSV
 
