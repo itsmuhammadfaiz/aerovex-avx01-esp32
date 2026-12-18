@@ -46,30 +46,30 @@ aerovex-avx01-esp32/
 | Komponen | Jumlah | Fungsi |
 |---|---|---|
 | ESP32 DevKit (ESP32-WROOM-32) | 1 | Mikrokontroler utama |
-| DHT22 | 1 | Sensor suhu dan kelembapan |
+| DHT22 (versi 3 pin) | 1 | Sensor suhu dan kelembapan |
 | MQ135 (modul) | 1 | Sensor gas, dibaca sebagai tegangan relatif |
 | LCD 16×2 + backpack I2C | 1 | Tampilan |
 | Level shifter I2C dua arah 3,3/5 V | 1 | Jalur SDA/SCL ke LCD |
-| Modul relay 5 V active-LOW | 1 | Saklar daya kipas |
+| Modul relay 5 V 1 kanal SRD-05VDC-SL-C, active-LOW, tanpa jumper JD-VCC | 1 | Saklar daya kipas |
 | BC547 + R 4,7 kΩ + R 10 kΩ (pull-down basis) | 1 set | Q1, driver input relay |
 | BC547 + R 1 kΩ + R 10 kΩ (pull-down basis) | 1 set | Q2, driver buzzer |
 | Resistor 10 kΩ | 2 | Pembagi tegangan AO MQ135 |
-| Buzzer pasif | 1 | Alarm suara (PWM) |
+| Buzzer piezo pasif | 1 | Alarm suara (PWM) |
 | LED kuning + R 330 Ω | 1 set | Alarm visual |
 | Push button | 1 | Tombol MODE |
 | Kipas DC 12 V 120 × 120 mm | 1 | Aktuator ventilasi |
-| Adaptor 12 V, fuse, kabel | sesuai | Catu daya kipas 12 V |
+| Adaptor 12 V 2 A + kabel | 1 | Catu daya kipas 12 V (tanpa fuse) |
 | Kabel USB ke laptop/adaptor USB | 1 | Daya 5 V ESP32 dan modul 5 V (lewat pin 5V/VIN) |
 
 ## Wiring
 
 | ESP32 | Terhubung ke | Catatan |
 |---|---|---|
-| GPIO4 | DHT22 DATA | Pull-up 10 kΩ ke 3,3 V jika sensor bare |
+| GPIO4 | DHT22 DATA | DHT22 versi 3 pin |
 | GPIO34 | MQ135 AO lewat pembagi 10k/10k | AO 5 V menjadi ±2,5 V; jangan sambung AO langsung |
 | GPIO21 | LCD SDA (via level shifter) | I2C 100 kHz |
 | GPIO22 | LCD SCL (via level shifter) | |
-| GPIO25 | Basis Q2 BC547, buzzer pasif | LEDC PWM 2 kHz, 8 bit |
+| GPIO25 | Basis Q2 BC547, buzzer piezo pasif | LEDC PWM 2 kHz, 8 bit |
 | GPIO26 | Basis Q1 BC547, IN relay | HIGH = kipas ON; kontak relay COM–NO |
 | GPIO27 | LED kuning + 330 Ω ke GND | |
 | GPIO32 | Push button NO ke GND | INPUT_PULLUP, interrupt CHANGE |
