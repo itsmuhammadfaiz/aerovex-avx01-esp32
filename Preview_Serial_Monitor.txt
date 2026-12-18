@@ -1,0 +1,27 @@
+CONTOH KELUARAN — HASIL SIMULASI, BUKAN DATA ALAT FISIK
+
++------------------------------------------------------------+
+|              AEROVEX AVX-01 | MONITOR SISTEM               |
++------------------------------------------------------------+
+  Waktu aktif : 00:03:56  |  Sampel: 94
+
+[1] KONDISI UDARA
+  Suhu       :  25.0 C  |  Tidak meminta ventilasi
+  Kelembapan :  60.0 %RH |  Tidak meminta ventilasi
+  MQ135      : 950 mV (ADC), delta +350 mV | Meminta ventilasi
+  Referensi  : 600 mV (referensi telah ditetapkan)
+  Informasi  : MQ135 relatif, bukan ppm/AQI atau jaminan udara aman.
+
+[2] SISTEM VENTILASI
+  Mode       : AUTO - kendali otomatis
+  Kipas      : ON / MENYALA (perintah relay, bukan pengukuran RPM/aliran)
+  Penyebab   : Permintaan respons relatif MQ135.
+  LCD        : Halaman MQ135
+
+[3] ALARM DAN INDIKATOR
+  Status     : Tidak ada alarm ambang aktif.
+  Buzzer     : OFF
+  LED kuning : OFF
+--------------------------------------------------------------
+  Ketik 0 untuk MENU | 7 untuk DIAGNOSIS | PAUSE untuk jeda log
+--------------------------------------------------------------
