@@ -54,6 +54,7 @@ aerovex-avx01-esp32/
 | BC547 + R 4,7 kΩ + R 10 kΩ (pull-down basis) | 1 set | Q1, driver input relay |
 | BC547 + R 1 kΩ + R 10 kΩ (pull-down basis) | 1 set | Q2, driver buzzer |
 | Resistor 10 kΩ | 2 | Pembagi tegangan AO MQ135 |
+| Resistor 10 kΩ | 1 | Pull-up DATA DHT22 ke 3,3 V |
 | Buzzer piezo pasif | 1 | Alarm suara (PWM) |
 | LED kuning + R 330 Ω | 1 set | Alarm visual |
 | Push button | 1 | Tombol MODE |
@@ -65,7 +66,7 @@ aerovex-avx01-esp32/
 
 | ESP32 | Terhubung ke | Catatan |
 |---|---|---|
-| GPIO4 | DHT22 DATA | DHT22 versi 3 pin |
+| GPIO4 | DHT22 DATA | DHT22 versi 3 pin; pull-up eksternal 10 kΩ dari DATA ke 3,3 V |
 | GPIO34 | MQ135 AO lewat pembagi 10k/10k | AO 5 V menjadi ±2,5 V; jangan sambung AO langsung |
 | GPIO21 | LCD SDA (via level shifter) | I2C 100 kHz |
 | GPIO22 | LCD SCL (via level shifter) | |
