@@ -1,0 +1,10 @@
+# Arduino / PlatformIO build output
+build/
+*.bin
+*.elf
+*.map
+.pio/
+.vscode/
+# OS
+.DS_Store
+Thumbs.db
