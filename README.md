@@ -7,6 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-ESP32--WROOM--32-E7352C)
 ![Framework](https://img.shields.io/badge/Arduino--ESP32-3.3.12-00979D)
 ![Firmware](https://img.shields.io/badge/firmware-2.1-blue)
+[![Compile firmware](https://github.com/itsmuhammadfaiz/aerovex-avx01-esp32/actions/workflows/compile.yml/badge.svg)](https://github.com/itsmuhammadfaiz/aerovex-avx01-esp32/actions/workflows/compile.yml)
 ![Pengujian](https://img.shields.io/badge/pengujian-12%2F13%20berhasil-brightgreen)
 
 <img src="docs/images/foto-sistem-lengkap.jpg" alt="AEROVEX AVX-01: control box dan filter box" width="720">
