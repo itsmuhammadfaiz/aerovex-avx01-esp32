@@ -29,7 +29,7 @@ AEROVEX AVX-01 membaca suhu dan kelembapan (DHT22) serta respons gas relatif (MQ
 |---|---|
 | Video presentasi dan demo | [Folder Google Drive](https://drive.google.com/drive/folders/12VtrbGOKc91c_P3vDOiRh-LhOcXnNOBL) |
 | Bukti pengujian (log, foto, video T01–T13) | [Folder Google Drive 01_Pengujian](https://drive.google.com/drive/folders/1RO0Ob-CyLd08psrM1e7A-BSPV8_T5c0H) |
-| Laporan akhir (PDF) | [PLACEHOLDER: tautan PDF laporan akhir] |
+| Laporan akhir | [Google Docs: Laporan Proyek Akhir AEROVEX AVX-01](https://docs.google.com/document/d/1uSBrMcBViFickcKCEq5_uRnGx4nXZSOj4LgaQFlLJrA/edit?usp=sharing) |
 | Ringkasan hasil uji | [`test-logs/RESULTS.md`](test-logs/RESULTS.md) |
 
 ## Daftar Isi
